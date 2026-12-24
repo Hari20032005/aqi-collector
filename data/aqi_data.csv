@@ -120909,3 +120909,13 @@ Lucknow,2026-12-24 02:12:25,5,1429.52,7.73,41.35,1.99,352.7,379.56,11.01,100,suc
 Hyderabad,2026-12-24 02:12:27,5,343.86,3.04,92.61,2.1,104.15,114.87,19.19,82,success
 Jaipur,2026-12-24 02:12:30,5,721.83,6.42,36.54,0.66,173.34,187.61,12.6,100,success
 Patna,2026-12-24 02:12:32,5,1311.98,11.85,36.34,4.48,293.65,330.33,12.97,94,success
+Delhi,2026-12-24 09:48:03,5,934.66,5.12,158.03,9.97,294.95,321.1,23.99,53,success
+Mumbai,2026-12-24 09:48:10,,,,,,,,,,error: Expecting value: line 1 column 1 (char 0)
+Chennai,2026-12-24 09:48:13,,,,,,,,,,error: Expecting value: line 1 column 1 (char 0)
+Kolkata,2026-12-24 09:48:16,5,1631.29,10.3,281.8,48.22,573.66,609.76,25.96,44,success
+Bengaluru,2026-12-24 09:48:29,,,,,,,,,,error: Expecting value: line 1 column 1 (char 0)
+Ahmedabad,2026-12-24 09:48:31,,,,,,,,,,error: Expecting value: line 1 column 1 (char 0)
+Lucknow,2026-12-24 09:48:34,,,,,,,,,,error: Expecting value: line 1 column 1 (char 0)
+Hyderabad,2026-12-24 09:48:36,,,,,,,,,,error: Expecting value: line 1 column 1 (char 0)
+Jaipur,2026-12-24 09:48:38,5,411.57,4.56,129.88,13.98,141.29,155.44,22.6,56,success
+Patna,2026-12-24 09:48:41,,,,,,,,,,error: Expecting value: line 1 column 1 (char 0)
